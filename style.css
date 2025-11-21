@@ -1,0 +1,1081 @@
+/* ============================================
+   Modern, Responsive CSS for Dance Academy
+   ============================================ */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #d63384;
+    --secondary-color: #ff6b9d;
+    --accent-color: #ffc107;
+    --dark-color: #2c3e50;
+    --light-color: #f8f9fa;
+    --text-color: #333;
+    --text-light: #666;
+    --border-color: #e0e0e0;
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 5px 20px rgba(0, 0, 0, 0.15);
+    --transition: all 0.3s ease;
+    --glow-color: rgba(214, 51, 132, 0.5);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-color);
+    overflow-x: hidden;
+}
+
+/* ============================================
+   DANCE-THEMED ANIMATIONS
+   ============================================ */
+
+/* Floating Animation - Creates smooth up/down movement like a dancer floating */
+/* Used for dancer silhouettes and decorative elements */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(2deg);
+    }
+}
+
+/* Pulse Animation - Gentle rhythmic pulsing like a heartbeat */
+/* Used for buttons to draw attention without being distracting */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(214, 51, 132, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(214, 51, 132, 0);
+    }
+}
+
+/* Wavy Background - Creates flowing wave motion */
+/* Used behind hero section for dynamic, dance-like movement */
+@keyframes wave {
+    0%, 100% {
+        transform: translateX(0) translateY(0);
+    }
+    25% {
+        transform: translateX(-5px) translateY(-10px);
+    }
+    50% {
+        transform: translateX(5px) translateY(-5px);
+    }
+    75% {
+        transform: translateX(-3px) translateY(-8px);
+    }
+}
+
+/* Rhythm Bounce - Subtle bounce animation with rhythm */
+/* Used on headings to add energy and movement */
+@keyframes rhythmBounce {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    25% {
+        transform: translateY(-3px) scale(1.02);
+    }
+    50% {
+        transform: translateY(0) scale(1);
+    }
+    75% {
+        transform: translateY(-2px) scale(1.01);
+    }
+}
+
+/* Glow Pulse - Creates a glowing effect that pulses */
+/* Used on hover for links and buttons */
+@keyframes glowPulse {
+    0%, 100% {
+        text-shadow: 0 0 5px rgba(214, 51, 132, 0.5),
+                     0 0 10px rgba(214, 51, 132, 0.3),
+                     0 0 15px rgba(214, 51, 132, 0.2);
+    }
+    50% {
+        text-shadow: 0 0 10px rgba(214, 51, 132, 0.8),
+                     0 0 20px rgba(214, 51, 132, 0.5),
+                     0 0 30px rgba(214, 51, 132, 0.3);
+    }
+}
+
+/* Slide In From Right - Smooth entrance animation */
+/* Used for form containers on login/signup pages */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Rotate Float - Combination of rotation and floating */
+/* Used for dance avatar illustrations */
+@keyframes rotateFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(0deg);
+    }
+    75% {
+        transform: translateY(-15px) rotate(-5deg);
+    }
+}
+
+/* Sway Float - Smooth swaying motion like a dancer */
+/* Used for main dancer avatar on hero and forms */
+@keyframes swayFloat {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px) rotate(-2deg);
+    }
+    25% {
+        transform: translateY(-15px) translateX(5px) rotate(2deg);
+    }
+    50% {
+        transform: translateY(-25px) translateX(0px) rotate(0deg);
+    }
+    75% {
+        transform: translateY(-15px) translateX(-5px) rotate(-2deg);
+    }
+}
+
+/* Input Glow - Gentle glow animation on input focus */
+/* Used for form input fields to provide visual feedback */
+@keyframes inputGlow {
+    0%, 100% {
+        box-shadow: 0 0 0 3px rgba(214, 51, 132, 0.1);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(214, 51, 132, 0.2),
+                    0 0 15px rgba(214, 51, 132, 0.15);
+    }
+}
+
+/* ============================================
+   Header Styles
+   ============================================ */
+
+header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 1.5rem 0;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+header h1 a {
+    color: white;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+header h1 a:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.header-nav {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.header-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: var(--transition);
+    position: relative;
+}
+
+.header-nav a:hover,
+.header-nav a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    gap: 4px;
+    z-index: 1001;
+}
+
+.mobile-menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+    transition: var(--transition);
+}
+
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* ============================================
+   Container
+   ============================================ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* ============================================
+   Hero Section
+   ============================================ */
+
+.hero {
+    background: linear-gradient(135deg, rgba(214, 51, 132, 0.9), rgba(255, 107, 157, 0.9)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><path d="M0,300 Q300,200 600,300 T1200,300 L1200,600 L0,600 Z" fill="rgba(255,255,255,0.1)"/></svg>');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Wavy background animation - Creates flowing movement behind hero */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M0,60 Q150,30 300,60 T600,60 T900,60 T1200,60 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.05)"/></svg>') repeat;
+    background-size: 1200px 120px;
+    animation: wave 8s ease-in-out infinite;
+    opacity: 0.6;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 60%;
+    margin: 0 auto;
+}
+
+/* Ensure hero content doesn't overlap with avatar on smaller screens */
+@media (max-width: 1024px) {
+    .hero-content {
+        max-width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        max-width: 85%;
+    }
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease, rhythmBounce 3s ease-in-out infinite 1s;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 1s ease 0.2s both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    box-shadow: var(--shadow);
+    position: relative;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+    animation: glowPulse 1.5s ease-in-out infinite;
+}
+
+/* Glow effect on button hover */
+.btn-primary:hover::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 50px;
+    z-index: -1;
+    filter: blur(8px);
+    opacity: 0.7;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.btn-large {
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+}
+
+/* ============================================
+   Sections
+   ============================================ */
+
+section {
+    padding: 4rem 0;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: var(--dark-color);
+    position: relative;
+    padding-bottom: 1rem;
+    animation: rhythmBounce 4s ease-in-out infinite;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 2px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.about-dance {
+    background: white;
+    margin: 2rem 0;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.about-dance .container {
+    padding: 3rem 2rem;
+}
+
+.about-dance p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-light);
+}
+
+/* ============================================
+   Video Section
+   ============================================ */
+
+.videos-section {
+    background: var(--light-color);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.video-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    z-index: 1;
+}
+
+.video-fallback {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 10px;
+    z-index: 2;
+    flex-direction: column;
+}
+
+.video-fallback.show {
+    display: flex;
+}
+
+.video-fallback p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.video-fallback a {
+    color: white;
+    text-decoration: underline;
+    font-weight: 600;
+    margin-left: 0.5rem;
+    transition: var(--transition);
+}
+
+.video-fallback a:hover {
+    opacity: 0.8;
+    text-decoration: none;
+}
+
+/* ============================================
+   Testimonials
+   ============================================ */
+
+.testimonials {
+    background: white;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.testimonial-card {
+    background: var(--light-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border-left: 4px solid var(--primary-color);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: var(--text-light);
+    font-size: 1.05rem;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--primary-color);
+    text-align: right;
+}
+
+/* ============================================
+   Creator Section
+   ============================================ */
+
+.creator-section {
+    background: var(--light-color);
+}
+
+.creator-card {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.creator-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    box-shadow: var(--shadow);
+}
+
+.creator-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.creator-info h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.creator-info h4 {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.creator-info p {
+    margin-bottom: 1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+.social-links {
+    margin-top: 1rem;
+}
+
+.social-links a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 0.5rem;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+.social-links span {
+    color: var(--text-light);
+    margin: 0 0.5rem;
+}
+
+/* ============================================
+   Forms
+   ============================================ */
+
+.form-container {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.signup-form,
+.login-form {
+    background: white;
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-hover);
+    width: 100%;
+    max-width: 500px;
+    margin: 2rem auto;
+    animation: slideInRight 0.8s ease-out;
+    position: relative;
+}
+
+.signup-form h2,
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    animation: rhythmBounce 3s ease-in-out infinite 0.5s;
+}
+
+.form-intro {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    animation: inputGlow 2s ease-in-out infinite;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.checkbox-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    font-weight: normal;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+}
+
+.forgot-password {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--text-light);
+}
+
+.form-footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+   Dancer Silhouette & Avatar Styles
+   ============================================ */
+
+/* Floating dancer silhouette - Used on homepage */
+.dancer-silhouette {
+    position: absolute;
+    width: 200px;
+    height: 300px;
+    opacity: 0.15;
+    z-index: 0;
+    animation: float 6s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.dancer-silhouette.left {
+    left: 5%;
+    top: 20%;
+    animation-delay: 0s;
+}
+
+.dancer-silhouette.right {
+    right: 5%;
+    top: 30%;
+    animation-delay: 2s;
+}
+
+/* Dance avatar for login/signup pages */
+.dance-avatar {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    opacity: 0.1;
+    z-index: 0;
+    animation: rotateFloat 8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.dance-avatar.top-left {
+    top: 10%;
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.dance-avatar.top-right {
+    top: 10%;
+    right: 5%;
+    animation-delay: 1s;
+}
+
+.dance-avatar.bottom-left {
+    bottom: 10%;
+    left: 5%;
+    animation-delay: 2s;
+}
+
+.dance-avatar.bottom-right {
+    bottom: 10%;
+    right: 5%;
+    animation-delay: 3s;
+}
+
+/* Form container with avatar positioning */
+.form-container {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ensure forms are above avatars */
+.signup-form,
+.login-form {
+    position: relative;
+    z-index: 2;
+}
+
+/* ============================================
+   Main Dancer Avatar - Hero & Forms
+   ============================================ */
+
+/* Main dancer avatar - positioned on right side of hero and next to forms */
+.dancer-avatar-main {
+    position: absolute;
+    width: 250px;
+    height: 350px;
+    opacity: 0.25;
+    z-index: 1;
+    animation: swayFloat 6s ease-in-out infinite;
+    pointer-events: none;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+/* Hero section avatar positioning */
+.hero .dancer-avatar-main {
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Form container avatar positioning - next to form */
+.form-container .dancer-avatar-main {
+    right: -50px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 200px;
+    height: 280px;
+    opacity: 0.2;
+}
+
+/* Responsive adjustments for hero avatar */
+@media (max-width: 1024px) {
+    .hero .dancer-avatar-main {
+        width: 200px;
+        height: 280px;
+        right: 2%;
+        opacity: 0.2;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero .dancer-avatar-main {
+        width: 150px;
+        height: 210px;
+        opacity: 0.15;
+    }
+    
+    .form-container .dancer-avatar-main {
+        width: 120px;
+        height: 168px;
+        right: -30px;
+        opacity: 0.15;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero .dancer-avatar-main {
+        display: none;
+    }
+    
+    .form-container .dancer-avatar-main {
+        display: none;
+    }
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+
+footer {
+    background: var(--dark-color);
+    color: white;
+    padding: 3rem 0 1rem;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+.footer-section a {
+    display: block;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    transition: var(--transition);
+}
+
+.footer-section a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .header-nav {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+    }
+    
+    .header-nav.active {
+        display: flex;
+    }
+    
+    .mobile-menu-toggle {
+        display: flex;
+        position: absolute;
+        right: 2rem;
+        top: 1.5rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    
+    section h2 {
+        font-size: 2rem;
+    }
+    
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .creator-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .creator-image {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .signup-form,
+    .login-form {
+        padding: 2rem 1.5rem;
+    }
+    
+    /* Hide or reduce dancer silhouettes on mobile */
+    .dancer-silhouette {
+        width: 100px;
+        height: 150px;
+        opacity: 0.08;
+    }
+    
+    .dance-avatar {
+        width: 80px;
+        height: 80px;
+        opacity: 0.05;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .header-content {
+        padding: 0 1rem;
+    }
+    
+    .hero {
+        padding: 4rem 1rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 1.5rem;
+    }
+    
+    section {
+        padding: 2rem 0;
+    }
+    
+    .about-dance .container {
+        padding: 2rem 1rem;
+    }
+    
+    /* Hide dancer silhouettes on very small screens */
+    .dancer-silhouette {
+        display: none;
+    }
+    
+    .dance-avatar {
+        display: none;
+    }
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+
+.text-center {
+    text-align: center;
+}
+
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mb-1 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 2rem; }

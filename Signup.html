@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign up for Dance Academy - Join our community of dancers and start your journey today">
+    <link rel="stylesheet" href="style.css">
+    <title>Dance Academy | SignUp Form</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><a href="index.html">Dance Academy</a></h1>
+            <nav class="header-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="dance-styles.html">Dance Styles</a>
+                <a href="schedule.html">Schedule</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="instructors.html">Instructors</a>
+                <a href="login.html">Login</a>
+                <a href="Signup.html" class="active">SignUp</a>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <main class="form-container">
+        <!-- Floating dance avatars for visual appeal -->
+        <svg class="dance-avatar top-left" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <!-- Dance pose avatar -->
+            <circle cx="50" cy="30" r="12" fill="rgba(214,51,132,0.2)"/>
+            <path d="M50,42 L50,70 M50,50 L35,60 M50,50 L65,60" stroke="rgba(214,51,132,0.2)" stroke-width="3"/>
+            <path d="M50,70 L40,90 M50,70 L60,90" stroke="rgba(214,51,132,0.2)" stroke-width="3"/>
+        </svg>
+        <svg class="dance-avatar top-right" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="30" r="12" fill="rgba(255,107,157,0.2)"/>
+            <path d="M50,42 L50,70 M50,50 L30,55 M50,50 L70,55" stroke="rgba(255,107,157,0.2)" stroke-width="3"/>
+            <path d="M50,70 L35,90 M50,70 L65,90" stroke="rgba(255,107,157,0.2)" stroke-width="3"/>
+        </svg>
+        <svg class="dance-avatar bottom-left" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="30" r="12" fill="rgba(214,51,132,0.15)"/>
+            <path d="M50,42 L50,70 M50,50 L40,65 M50,50 L60,65" stroke="rgba(214,51,132,0.15)" stroke-width="3"/>
+            <path d="M50,70 L45,90 M50,70 L55,90" stroke="rgba(214,51,132,0.15)" stroke-width="3"/>
+        </svg>
+        <!-- Main animated dancer avatar next to form -->
+        <svg class="dancer-avatar-main" viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+            <!-- Dancer Avatar - Graceful pose -->
+            <circle cx="100" cy="40" r="18" fill="rgba(214,51,132,0.3)" stroke="rgba(214,51,132,0.5)" stroke-width="2"/>
+            <path d="M85,35 Q75,25 80,20 Q90,15 100,20 Q110,15 120,20 Q125,25 115,35" 
+                  fill="rgba(214,51,132,0.25)" stroke="rgba(214,51,132,0.4)" stroke-width="1.5"/>
+            <ellipse cx="100" cy="100" rx="25" ry="40" fill="rgba(214,51,132,0.3)" stroke="rgba(214,51,132,0.5)" stroke-width="2"/>
+            <path d="M75,90 Q60,70 50,85 Q45,95 55,105" 
+                  fill="none" stroke="rgba(214,51,132,0.4)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="55" cy="105" r="6" fill="rgba(214,51,132,0.3)"/>
+            <path d="M125,90 Q140,70 150,85 Q155,95 145,105" 
+                  fill="none" stroke="rgba(214,51,132,0.4)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="145" cy="105" r="6" fill="rgba(214,51,132,0.3)"/>
+            <path d="M90,140 Q85,180 75,220 Q70,240 80,250" 
+                  fill="none" stroke="rgba(214,51,132,0.4)" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="80" cy="250" rx="8" ry="12" fill="rgba(214,51,132,0.3)"/>
+            <path d="M110,140 Q115,180 125,220 Q130,240 120,250" 
+                  fill="none" stroke="rgba(214,51,132,0.4)" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="120" cy="250" rx="8" ry="12" fill="rgba(214,51,132,0.3)"/>
+            <path d="M75,140 Q70,160 75,180 Q100,200 125,180 Q130,160 125,140" 
+                  fill="rgba(214,51,132,0.2)" stroke="rgba(214,51,132,0.35)" stroke-width="2"/>
+        </svg>
+        <form method="post" action="#" class="signup-form">
+            <h2>Create Your Account</h2>
+            <p class="form-intro">Join our dance community and start your journey today!</p>
+            
+            <div class="form-group">
+                <label for="firstName">First Name: *</label>
+                <input type="text" name="firstName" id="firstName" placeholder="Enter your first name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="lastName">Last Name: *</label>
+                <input type="text" name="lastName" id="lastName" placeholder="Enter your last name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email: *</label>
+                <input type="email" name="email" id="email" placeholder="your.email@example.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" name="phone" id="phone" placeholder="+1 (555) 123-4567">
+            </div>
+            
+            <div class="form-group">
+                <label for="address">Address: *</label>
+                <textarea name="address" id="address" rows="4" placeholder="Enter your full address" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password: *</label>
+                <input type="password" name="password" id="password" placeholder="Create a strong password" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password: *</label>
+                <input type="password" name="confirmPassword" id="confirmPassword" placeholder="Re-enter your password" required>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Sign Up</button>
+            
+            <p class="form-footer">Already have an account? <a href="login.html">Login Here</a></p>
+        </form>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="about.html">About Us</a>
+                <a href="dance-styles.html">Dance Styles</a>
+                <a href="schedule.html">Class Schedule</a>
+                <a href="instructors.html">Our Instructors</a>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="terms.html">Terms and Privacy</a>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="YouTube">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Dance Academy. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

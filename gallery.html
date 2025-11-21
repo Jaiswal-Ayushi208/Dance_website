@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery - View photos and videos from Dance Academy performances, classes, and events">
+    <link rel="stylesheet" href="style.css">
+    <title>Dance Academy | Gallery</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><a href="index.html">Dance Academy</a></h1>
+            <nav class="header-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="dance-styles.html">Dance Styles</a>
+                <a href="schedule.html">Schedule</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="instructors.html">Instructors</a>
+                <a href="login.html">Login</a>
+                <a href="Signup.html">SignUp</a>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Gallery</h2>
+                <p>Capturing moments of grace and expression</p>
+            </div>
+        </section>
+        
+        <section class="about-dance">
+            <div class="container">
+                <div class="video-grid" style="grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));">
+                    <div class="gallery-item" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Annual Recital 2024</h3>
+                            <p>Our students showcase their talent</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #667eea, #764ba2); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Ballet Class</h3>
+                            <p>Elegance in motion</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #f093fb, #f5576c); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Hip-Hop Workshop</h3>
+                            <p>Energy and rhythm</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #4facfe, #00f2fe); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Contemporary Performance</h3>
+                            <p>Expressive movements</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #43e97b, #38f9d7); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Latin Dance Night</h3>
+                            <p>Passion and rhythm</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #fa709a, #fee140); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Bollywood Showcase</h3>
+                            <p>Vibrant and colorful</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #30cfd0, #330867); border-radius: 10px; padding: 2rem; text-align: center; color: white; min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Jazz Ensemble</h3>
+                            <p>Dynamic performances</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" style="background: linear-gradient(135deg, #a8edea, #fed6e3); border-radius: 10px; padding: 2rem; text-align: center; color: var(--dark-color); min-height: 200px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow);">
+                        <div>
+                            <h3>Tap Dance Class</h3>
+                            <p>Rhythm and timing</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center" style="margin-top: 3rem;">
+                    <p style="font-size: 1.2rem; margin-bottom: 1rem;">Want to see more? Join us and be part of our next performance!</p>
+                    <a href="Signup.html" class="btn btn-primary btn-large">Join Now</a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="videos-section">
+            <div class="container">
+                <h2>Performance Videos</h2>
+                <div class="video-grid">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube-nocookie.com/embed/kqUzNUNEUjY?rel=0&modestbranding=1" 
+                            title="Dance Performance Video - Gallery"
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                        <div class="video-fallback">
+                            <p>Unable to load video. <a href="https://www.youtube.com/watch?v=kqUzNUNEUjY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+                        </div>
+                    </div>
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube-nocookie.com/embed/s7QW6tZi6io?rel=0&modestbranding=1" 
+                            title="Dance Performance Video - Gallery"
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                        <div class="video-fallback">
+                            <p>Unable to load video. <a href="https://www.youtube.com/watch?v=s7QW6tZi6io" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="about.html">About Us</a>
+                <a href="dance-styles.html">Dance Styles</a>
+                <a href="schedule.html">Class Schedule</a>
+                <a href="instructors.html">Our Instructors</a>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="terms.html">Terms and Privacy</a>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="YouTube">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Dance Academy. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
